@@ -38,7 +38,7 @@ Läsarna arbetar inom många olika inriktningar. Varje upplaga ska spegla flera 
 - Drönarfotografi: Transportstyrelsen och EU:s drönarregler (EASA), behörigheter och kategorier, flygförbud och skyddsobjekt, regler för spridning av flygbilder, försäkring, nya drönare och sensorer
 
 ## Primärkällor att kolla varje gång
-sfoto.se, kamerabild.se, fotosidan.se, Resumé, Dagens Media, Realtid, SVT Kultur, regeringen.se, riksdagen.se, curia.europa.eu, copyswede.se, bildupphovsratt.se, prv.se, boverket.se, IRM, PetaPixel, DIY Photography, Fstoppers, c2pa.org, iptc.org
+sfoto.se, Fotografisk Tidskrift, kamerabild.se, fotosidan.se, Resumé, Dagens Media, Realtid, SVT Kultur, regeringen.se, riksdagen.se, curia.europa.eu, copyswede.se, bildupphovsratt.se, prv.se, boverket.se, IRM, PetaPixel, DIY Photography, Fstoppers, British Journal of Photography, Amateur Photographer, Digital Camera World, DPReview, c2pa.org, iptc.org
 
 ## AI och upphovsrätt
 Det här området bevakas utförligare än de andra, med egna sökningar varje månad. Det ersätter inte de övriga områdena: punkterna ska fortfarande klara urvalskriterierna, och upplagan ska spegla flera yrkesinriktningar.
@@ -49,21 +49,33 @@ Omfång: nyheter som rör Sverige, eller EU med tydlig svensk relevans.
 - Domstolsfall, utredningar, remisser och politiska förslag
 - Branschavtal och kollektiva lösningar, inklusive ersättning (privatkopiering, avtalslicenser)
 - Ursprungsmärkning: C2PA/Content Credentials, IPTC, sårbarheter och hur mycket det faktiskt används
+- Skydd för det AI skapar: om AI-genererat material kan skyddas, vem som äger det, och intrångsfall
+- Deepfakes och porträtt: upphovsrätt, porträttskydd och märkning när verkliga personer avbildas
+- Prejudikat från andra kreativa områden (musik, böcker, film, press) som kan påverka bild, enligt viktningen nedan
 
 Uteslut allmänna AI-nyheter utan koppling till kreatörers rättigheter, till exempel nya modeller, företagsaffärer och produktlanseringar.
 
 Källor för det här området (några finns också bland primärkällorna ovan och behöver bara kollas en gång):
-- Medier: SVT, Sveriges Radio, TT, de stora dagstidningarna, Journalisten, Dagens Media, Resumé, Medievärlden, Dagens Juridik, NIR, Fotografisk Tidskrift, branschmedier för tech, musik, bok och kultur
-- Myndigheter och politik: regeringen.se, riksdagen.se, PRV, IMY, Digg, Kulturrådet, Konstnärsnämnden
-- Organisationer: SFF, Svenska Tecknare, KRO, Bildupphovsrätt, Bonus Copyright Access, Copyswede, Stim, SAMI, IFPI, Journalistförbundet, Författarförbundet, Förläggareföreningen, Klys, TU/Utgivarna
+- Medier: SVT, Sveriges Radio, TT, de stora dagstidningarna (DN, SvD, GP, Sydsvenskan, Expressen och Aftonbladet, inklusive kultursidorna), Di, Ny Teknik, Computer Sweden, Breakit, Journalisten, Dagens Media, Resumé, Medievärlden, Dagens Juridik, Advokaten, NIR, Fotografisk Tidskrift, Svensk Bokhandel, Musikindustrin, Konstnären, Kulturens Värld och andra branschmedier för tech, musik, bok och kultur
+- Myndigheter och politik: regeringen.se (särskilt Justitie- och Kulturdepartementet), riksdagen.se, PRV, IMY, Digg, Kulturrådet, Konstnärsnämnden
+- Organisationer: SFF, Svenska Tecknare, KRO, Bildupphovsrätt, Bonus Copyright Access, Copyswede, Stim, SAMI, IFPI, Journalistförbundet, Författarförbundet, Förläggareföreningen, Klys, TU/Utgivarna, Musikförläggarna, Scen & Film, Svenska Filminstitutet, KIF
 - EU: kommissionen och AI Office, Europaparlamentet, EU-domstolen, EUIPO
-- Norden: bara 1 till 3 särskilt viktiga nyheter per upplaga
+- Norden: bara 1 till 3 särskilt viktiga nyheter per upplaga, till exempel från Kopinor, Copydan, Kopiosto, BONO och de nordiska fotografförbunden
 
 Sökmetod:
 - Sök med både svenska och engelska ord, till exempel upphovsrätt AI, AI-träning, TDM, opt-out, AI-förordningen märkning, copyright AI training, text and data mining, AI Act transparency, Content Credentials
-- Gör flera riktade sökningar per delområde och källa i stället för några få breda
+- Gör flera riktade sökningar per delområde och källa i stället för några få breda, gärna med site: mot en enskild källa
 - Täck hela perioden, inte bara de senaste dagarna. Sök gärna per vecka eller med datum i sökningen
 - Slå ihop dubbletter: samma händelse från flera källor blir en punkt med flera källor
+- Är perioden tunn för området, säg det i I korthet hellre än att fylla ut
+
+## Viktning: hur nära fotografens vardag
+Bedöm varje kandidat efter hur nära den ligger en svensk yrkesfotografs vardag: uppdrag, priser, avtal, rättigheter, verktyg och kunder. Det avgör om den kommer med, var den hamnar och hur mycket plats den får.
+1. Direkt: påverkar fotografers arbete, intäkter eller rättigheter redan nu eller inom kort. Prioriteras och får full punkt med nästa steg.
+2. Nära: berör bild eller fotografer indirekt, till exempel en dom om pressbilder, ett nytt licensavtal för bild eller en ändring hos en plattform fotografer använder. Tas med när det finns utrymme.
+3. Längre bort: gäller andra kreatörer (musik, böcker, film, journalistik) eller allmän AI-politik, men kan bli prejudikat eller visa vart bildområdet är på väg. Tas bara med om det är tydligt betydelsefullt, och då kort, gärna under Över tid, med en mening om varför det spelar roll för fotografer.
+
+Gör bedömningen själv. Hellre en kortare upplaga med relevanta punkter än en längre med perifera.
 
 ## Urvalskriterier
 En punkt ska uppfylla minst 1, 2 och 4.
