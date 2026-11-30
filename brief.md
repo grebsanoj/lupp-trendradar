@@ -12,9 +12,7 @@ Lupp Studio. Inga personnamn i byline eller text.
 3. Globalt bara vid tydlig effekt här (stora bildbyråer, plattformar, kameratillverkare, stora varumärken)
 
 ## Bevakningsområden
-- Upphovsrätt och ersättning: svensk lag, EU-domstolen, Copyswede, Bildupphovsrätt, Stim som modell, PRV
-- AI och regelverk: AI-förordningen (särskilt art. 50), märkning, TDM-reservation, AI-licenser
-- Ursprung och äkthet: C2PA/Content Credentials, IPTC, sårbarheter och verklig adoption
+- AI och upphovsrätt: upphovsrätt och ersättning, AI-träning och licensiering, AI-förordningen, ursprungsmärkning. Har en egen, utförligare bevakning, se avsnittet AI och upphovsrätt nedan
 - Uppdragsmarknaden: reklam (IRM, byråernas affärsmodeller), bygg och fastighet (Boverket, SCB), mode och handel, besöksnäring, offentlig upphandling
 - Media och bildbyråer: Getty, TT, mediehusens frilansavtal, tidskrifter och print
 - Teknik och arbetsflöde: kameror, programvara, tethering, efterbehandling, bara om det ändrar hur man jobbar
@@ -41,6 +39,31 @@ Läsarna arbetar inom många olika inriktningar. Varje upplaga ska spegla flera 
 
 ## Primärkällor att kolla varje gång
 sfoto.se, kamerabild.se, fotosidan.se, Resumé, Dagens Media, Realtid, SVT Kultur, regeringen.se, riksdagen.se, curia.europa.eu, copyswede.se, bildupphovsratt.se, prv.se, boverket.se, IRM, PetaPixel, DIY Photography, Fstoppers, c2pa.org, iptc.org
+
+## AI och upphovsrätt
+Det här området bevakas utförligare än de andra, med egna sökningar varje månad. Det ersätter inte de övriga områdena: punkterna ska fortfarande klara urvalskriterierna, och upplagan ska spegla flera yrkesinriktningar.
+
+Omfång: nyheter som rör Sverige, eller EU med tydlig svensk relevans.
+- Upphovsrätt och AI-träning, TDM-undantaget, opt-out (reservation mot text- och datautvinning) och licensiering
+- AI-förordningens transparens- och märkningskrav (särskilt artikel 50)
+- Domstolsfall, utredningar, remisser och politiska förslag
+- Branschavtal och kollektiva lösningar, inklusive ersättning (privatkopiering, avtalslicenser)
+- Ursprungsmärkning: C2PA/Content Credentials, IPTC, sårbarheter och hur mycket det faktiskt används
+
+Uteslut allmänna AI-nyheter utan koppling till kreatörers rättigheter, till exempel nya modeller, företagsaffärer och produktlanseringar.
+
+Källor för det här området (några finns också bland primärkällorna ovan och behöver bara kollas en gång):
+- Medier: SVT, Sveriges Radio, TT, de stora dagstidningarna, Journalisten, Dagens Media, Resumé, Medievärlden, Dagens Juridik, NIR, Fotografisk Tidskrift, branschmedier för tech, musik, bok och kultur
+- Myndigheter och politik: regeringen.se, riksdagen.se, PRV, IMY, Digg, Kulturrådet, Konstnärsnämnden
+- Organisationer: SFF, Svenska Tecknare, KRO, Bildupphovsrätt, Bonus Copyright Access, Copyswede, Stim, SAMI, IFPI, Journalistförbundet, Författarförbundet, Förläggareföreningen, Klys, TU/Utgivarna
+- EU: kommissionen och AI Office, Europaparlamentet, EU-domstolen, EUIPO
+- Norden: bara 1 till 3 särskilt viktiga nyheter per upplaga
+
+Sökmetod:
+- Sök med både svenska och engelska ord, till exempel upphovsrätt AI, AI-träning, TDM, opt-out, AI-förordningen märkning, copyright AI training, text and data mining, AI Act transparency, Content Credentials
+- Gör flera riktade sökningar per delområde och källa i stället för några få breda
+- Täck hela perioden, inte bara de senaste dagarna. Sök gärna per vecka eller med datum i sökningen
+- Slå ihop dubbletter: samma händelse från flera källor blir en punkt med flera källor
 
 ## Urvalskriterier
 En punkt ska uppfylla minst 1, 2 och 4.
